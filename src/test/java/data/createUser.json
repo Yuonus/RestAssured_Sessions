@@ -1,0 +1,14 @@
+//{
+//    "name": "Sabawoon Yuonus",
+//    "email": "sabawoona@stech.com",
+//    "gender": "male",
+//    "status": "active"
+//}
+// Remember that JSON files does not accept any comments -- this commented section should be removed other wise the test will fail
+
+{
+    "name": "Sabawoon Yuonus",
+    "email": "UNIQUE_EMAIL_HERE",
+    "gender": "male",
+    "status": "active"
+}
