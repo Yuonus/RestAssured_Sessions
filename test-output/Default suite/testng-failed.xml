@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="postapis.OAuth2Test">
+      <class name="postapis.BookingAuthWithPojoTest">
         <methods>
-          <include name="getFlightInfoTest"/>
+          <include name="getBookingAuthTokenTest_With_JSON_String"/>
         </methods>
-      </class> <!-- postapis.OAuth2Test -->
+      </class> <!-- postapis.BookingAuthWithPojoTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

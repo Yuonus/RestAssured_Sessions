@@ -102,5 +102,29 @@ public class BookingAutTest {
 		Assert.assertNotNull(tokenId);
 		
 	}
+	
+/*		POJO Class Rules
+ 	Plain Old Java Object
+ 	1: Is an independent class
+ 	2: Cannot extend other classes
+ 	3: Cannot implement other interfaces
+ 	4: POJO class must be public
+ 	5: Instance variables must be private --> Encapsulation 
+ 	6: Should use public get() and set() (Getter and Setter) to access the private variables
+ 	7: Must have a public default constructor
+ 
+ Uses: ?
+ 	a: Serialization
+ 	b: De-serialization
+ Serialization
+ 	:: AKA Marshalling
+ 	:: Conversion of the Java object (POJO) to JSON or XML formats
+ 	:: Y the conversion?
+ 		A: So it can be sent over the internet -- because internet speaks with JSON not Java objects
+ Des-erialization:
+ 	:: AKA unmarshalling
+ 	:: Reverse of the marshalling -- JSON to POJO
+ 
+ */
 
 }
