@@ -21,7 +21,7 @@ public class ProductLombok {
 
 	@NoArgsConstructor
 	@AllArgsConstructor
-	@Data 
+	@Data
 	public static class Rating {
 		private double rate;
 		private int count;
