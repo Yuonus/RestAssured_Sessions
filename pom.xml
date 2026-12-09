@@ -55,6 +55,13 @@
 			<version>1.18.48</version>
 		</dependency>
 
+<!--This dependency has vulnerability needs to be removed-->
+<!--		<dependency>-->
+<!--			<groupId>org.wiremock</groupId>-->
+<!--			<artifactId>wiremock</artifactId>-->
+<!--			<version>4.0.0-beta.44</version>-->
+<!--		</dependency>-->
+
 	</dependencies>
 
 

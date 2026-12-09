@@ -14,6 +14,10 @@ public class ProductLombokTest {
 	public void getProductTest_WithPOJO_Lombok() {
 		RestAssured.baseURI = "https://fakestoreapi.com";
 		Response response = given().when().get("/products");
+		System.out.println("Status: " + response.getStatusCode());
+		System.out.println("Body: " + response.getBody().asString());
+
+		response.then().statusCode(200);
 
 		ObjectMapper mapper = new ObjectMapper(); // Import it from jackson.databind
 		ProductLombok product[] = mapper.readValue(response.getBody().asString(), ProductLombok[].class);

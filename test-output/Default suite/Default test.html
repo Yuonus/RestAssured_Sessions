@@ -57,9 +57,9 @@ function toggleAllBoxes() {
 <tr>
 <td>Tests passed/Failed/Skipped:</td><td>0/1/0</td>
 </tr><tr>
-<td>Started on:</td><td>Sat Dec 05 19:57:06 EST 2026</td>
+<td>Started on:</td><td>Tue Dec 08 14:52:01 EST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>1 seconds (1614 ms)</td>
+<tr><td>Total time:</td><td>0 seconds (742 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -76,23 +76,16 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='com.product.api.ProductAPITest.getProductTest_BDDStyle()'><b>getProductTest_BDDStyle</b><br>Test class: com.product.api.ProductAPITest</td>
-<td><div><pre>tools.jackson.databind.exc.InvalidDefinitionException: Cannot construct instance of `com.product.api.ProductResponse` (no Creators, like default constructor, exist): cannot deserialize from Object value (no delegate- or property-based Creator)
- at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); byte offset: #UNKNOWN] (through reference chain: java.lang.Object[][0])
-	at tools.jackson.databind.exc.InvalidDefinitionException.from(InvalidDefinitionException.java:70)
-	at tools.jackson.databind.DeserializationContext.reportBadDefinition(DeserializationContext.java:2160)
-	at tools.jackson.databind.DatabindContext.reportBadDefinition(DatabindContext.java:702)
-	at tools.jackson.databind.DeserializationContext.handleMissingInstantiator(DeserializationContext.java:1690)
-	at tools.jackson.databind.deser.bean.BeanDeserializerBase.deserializeFromObjectUsingNonDefault(BeanDeserializerBase.java:1744)
-	at tools.jackson.databind.deser.bean.BeanDeserializer.deserializeFromObject(BeanDeserializer.java:690)
-	at tools.jackson.databind.deser.bean.BeanDeserializer.deserialize(BeanDeserializer.java:209)
-	at tools.jackson.databind.deser.jdk.ObjectArrayDeserializer._deserializeNoNullChecks(ObjectArrayDeserializer.java:502)
-	at tools.jackson.databind.deser.jdk.ObjectArrayDeserializer._deserialize(ObjectArrayDeserializer.java:260)
-	at tools.jackson.databind.deser.jdk.ObjectArrayDeserializer.deserialize(ObjectArrayDeserializer.java:208)
-	at tools.jackson.databind.deser.DeserializationContextExt.readRootValue(DeserializationContextExt.java:352)
-	at tools.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:2696)
-	at tools.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:1556)
-	at com.product.api.ProductAPITest.getProductTest_BDDStyle(ProductAPITest.java:36)
+<td title='com.product.api.ProductLombokTest.getProductTest_WithPOJO_Lombok()'><b>getProductTest_WithPOJO_Lombok</b><br>Test class: com.product.api.ProductLombokTest</td>
+<td><div><pre>java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;200&gt; but was &lt;403&gt;.
+
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.java:623)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.java:978)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.java:225)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.java:230)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:101)
+	at com.product.api.ProductLombokTest.getProductTest_WithPOJO_Lombok(ProductLombokTest.java:20)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -119,23 +112,16 @@ function toggleAllBoxes() {
 	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</pre></div><a href='#' onClick='toggleBox("stack-trace1377301456", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1377301456'><pre>tools.jackson.databind.exc.InvalidDefinitionException: Cannot construct instance of `com.product.api.ProductResponse` (no Creators, like default constructor, exist): cannot deserialize from Object value (no delegate- or property-based Creator)
- at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); byte offset: #UNKNOWN] (through reference chain: java.lang.Object[][0])
-	at tools.jackson.databind.exc.InvalidDefinitionException.from(InvalidDefinitionException.java:70)
-	at tools.jackson.databind.DeserializationContext.reportBadDefinition(DeserializationContext.java:2160)
-	at tools.jackson.databind.DatabindContext.reportBadDefinition(DatabindContext.java:702)
-	at tools.jackson.databind.DeserializationContext.handleMissingInstantiator(DeserializationContext.java:1690)
-	at tools.jackson.databind.deser.bean.BeanDeserializerBase.deserializeFromObjectUsingNonDefault(BeanDeserializerBase.java:1744)
-	at tools.jackson.databind.deser.bean.BeanDeserializer.deserializeFromObject(BeanDeserializer.java:690)
-	at tools.jackson.databind.deser.bean.BeanDeserializer.deserialize(BeanDeserializer.java:209)
-	at tools.jackson.databind.deser.jdk.ObjectArrayDeserializer._deserializeNoNullChecks(ObjectArrayDeserializer.java:502)
-	at tools.jackson.databind.deser.jdk.ObjectArrayDeserializer._deserialize(ObjectArrayDeserializer.java:260)
-	at tools.jackson.databind.deser.jdk.ObjectArrayDeserializer.deserialize(ObjectArrayDeserializer.java:208)
-	at tools.jackson.databind.deser.DeserializationContextExt.readRootValue(DeserializationContextExt.java:352)
-	at tools.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:2696)
-	at tools.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:1556)
-	at com.product.api.ProductAPITest.getProductTest_BDDStyle(ProductAPITest.java:36)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1341404543", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1341404543'><pre>java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;200&gt; but was &lt;403&gt;.
+
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.java:623)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.java:978)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.java:225)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.java:230)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:101)
+	at com.product.api.ProductLombokTest.getProductTest_WithPOJO_Lombok(ProductLombokTest.java:20)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -163,8 +149,8 @@ function toggleAllBoxes() {
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 </pre></div></td>
-<td>1</td>
-<td>com.product.api.ProductAPITest@59662a0b</td></tr>
+<td>0</td>
+<td>com.product.api.ProductLombokTest@62ddbd7e</td></tr>
 </table><p>
 </body>
 </html>

@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.product.api.ProductAPITest">
+      <class name="com.product.api.ProductLombokTest">
         <methods>
-          <include name="getProductTest_BDDStyle"/>
+          <include name="getProductTest_WithPOJO_Lombok"/>
         </methods>
-      </class> <!-- com.product.api.ProductAPITest -->
+      </class> <!-- com.product.api.ProductLombokTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

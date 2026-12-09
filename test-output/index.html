@@ -50,7 +50,7 @@
               <ul>
                 <li>
                   <a href="#" panel-name="test-xml-Default_suite" class="navigator-link ">
-                    <span>C:\Users\syuonus\AppData\Local\Temp\2\testng-eclipse-1934127005\testng-customsuite.xml</span>
+                    <span>C:\Users\DMVTEK\AppData\Local\Temp\testng-eclipse--1828830831\testng-customsuite.xml</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
@@ -103,7 +103,7 @@
                     <div class="method-list-content failed suite-Default_suite">
                       <span>
                         <img src="failed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Default_suite" title="com.product.api.ProductAPITest" class="method navigator-link" hash-for-method="getProductTest_BDDStyle">getProductTest_BDDStyle</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Default_suite" title="com.product.api.ProductLombokTest" class="method navigator-link" hash-for-method="getProductTest_WithPOJO_Lombok">getProductTest_WithPOJO_Lombok</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content failed suite-Default_suite -->
@@ -121,30 +121,23 @@
           <div class="suite-Default_suite-class-failed">
             <div class="main-panel-header rounded-window-top">
               <img src="failed.png"/>
-              <span class="class-name">com.product.api.ProductAPITest</span>
+              <span class="class-name">com.product.api.ProductLombokTest</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
-                  <a name="getProductTest_BDDStyle">
-                  </a> <!-- getProductTest_BDDStyle -->
-                  <span class="method-name">getProductTest_BDDStyle</span>
-                  <div class="stack-trace">tools.jackson.databind.exc.InvalidDefinitionException: Cannot construct instance of `com.product.api.ProductResponse` (no Creators, like default constructor, exist): cannot deserialize from Object value (no delegate- or property-based Creator)
- at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); byte offset: #UNKNOWN] (through reference chain: java.lang.Object[][0])
-	at tools.jackson.databind.exc.InvalidDefinitionException.from(InvalidDefinitionException.java:70)
-	at tools.jackson.databind.DeserializationContext.reportBadDefinition(DeserializationContext.java:2160)
-	at tools.jackson.databind.DatabindContext.reportBadDefinition(DatabindContext.java:702)
-	at tools.jackson.databind.DeserializationContext.handleMissingInstantiator(DeserializationContext.java:1690)
-	at tools.jackson.databind.deser.bean.BeanDeserializerBase.deserializeFromObjectUsingNonDefault(BeanDeserializerBase.java:1744)
-	at tools.jackson.databind.deser.bean.BeanDeserializer.deserializeFromObject(BeanDeserializer.java:690)
-	at tools.jackson.databind.deser.bean.BeanDeserializer.deserialize(BeanDeserializer.java:209)
-	at tools.jackson.databind.deser.jdk.ObjectArrayDeserializer._deserializeNoNullChecks(ObjectArrayDeserializer.java:502)
-	at tools.jackson.databind.deser.jdk.ObjectArrayDeserializer._deserialize(ObjectArrayDeserializer.java:260)
-	at tools.jackson.databind.deser.jdk.ObjectArrayDeserializer.deserialize(ObjectArrayDeserializer.java:208)
-	at tools.jackson.databind.deser.DeserializationContextExt.readRootValue(DeserializationContextExt.java:352)
-	at tools.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:2696)
-	at tools.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:1556)
-	at com.product.api.ProductAPITest.getProductTest_BDDStyle(ProductAPITest.java:36)
+                  <a name="getProductTest_WithPOJO_Lombok">
+                  </a> <!-- getProductTest_WithPOJO_Lombok -->
+                  <span class="method-name">getProductTest_WithPOJO_Lombok</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;200&gt; but was &lt;403&gt;.
+
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.java:623)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.java:978)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.java:225)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.java:230)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:101)
+	at com.product.api.ProductLombokTest.getProductTest_WithPOJO_Lombok(ProductLombokTest.java:20)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -180,7 +173,7 @@
         </div> <!-- panel Default_suite -->
         <div panel-name="test-xml-Default_suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">C:\Users\syuonus\AppData\Local\Temp\2\testng-eclipse-1934127005\testng-customsuite.xml</span>
+            <span class="header-content">C:\Users\DMVTEK\AppData\Local\Temp\testng-eclipse--1828830831\testng-customsuite.xml</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <pre>
@@ -189,7 +182,7 @@
 &lt;suite name=&quot;Default suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
   &lt;test thread-count=&quot;5&quot; name=&quot;Default test&quot; verbose=&quot;2&quot;&gt;
     &lt;classes&gt;
-      &lt;class name=&quot;com.product.api.ProductAPITest&quot;/&gt;
+      &lt;class name=&quot;com.product.api.ProductLombokTest&quot;/&gt;
     &lt;/classes&gt;
   &lt;/test&gt; &lt;!-- Default test --&gt;
 &lt;/suite&gt; &lt;!-- Default suite --&gt;
@@ -231,14 +224,14 @@ data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
 data.addRows(1);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'getProductTest_BDDStyle')
-data.setCell(0, 2, 'com.product.api.ProductAPITest')
-data.setCell(0, 3, 1579);
+data.setCell(0, 1, 'getProductTest_WithPOJO_Lombok')
+data.setCell(0, 2, 'com.product.api.ProductLombokTest')
+data.setCell(0, 3, 711);
 window.suiteTableData['Default_suite']= { tableData: data, tableDiv: 'times-div-Default_suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 1 seconds</span>
+              <span class="suite-total-time">Total running time: 711 ms</span>
               <div id="times-div-Default_suite">
               </div> <!-- times-div-Default_suite -->
             </div> <!-- times-div -->
@@ -264,11 +257,11 @@ return data;
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="chronological-class">
-              <div class="chronological-class-name">com.product.api.ProductAPITest</div> <!-- chronological-class-name -->
+              <div class="chronological-class-name">com.product.api.ProductLombokTest</div> <!-- chronological-class-name -->
               <div class="test-method">
                 <img src="failed.png">
                 </img>
-                <span class="method-name">getProductTest_BDDStyle</span>
+                <span class="method-name">getProductTest_WithPOJO_Lombok</span>
                 <span class="method-start">0 ms</span>
               </div> <!-- test-method -->
           </div> <!-- main-panel-content rounded-window-bottom -->

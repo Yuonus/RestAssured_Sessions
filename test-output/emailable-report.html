@@ -9,26 +9,19 @@
 <table>
 <tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
 <tr><th colspan="8">Default suite</th></tr>
-<tr><td><a href="#t0">Default test</a></td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num attn">1</td><td class="num">1,614</td><td></td><td></td></tr>
+<tr><td><a href="#t0">Default test</a></td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num attn">1</td><td class="num">742</td><td></td><td></td></tr>
 </table>
-<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Default suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Default test &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">com.product.api.ProductAPITest</td><td><a href="#m0">getProductTest_BDDStyle</a></td><td rowspan="1">1796518626048</td><td rowspan="1">1579</td></tr></tbody>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Default suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Default test &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">com.product.api.ProductLombokTest</td><td><a href="#m0">getProductTest_WithPOJO_Lombok</a></td><td rowspan="1">1796759521425</td><td rowspan="1">711</td></tr></tbody>
 </table>
-<h2>Default test</h2><h3 id="m0">com.product.api.ProductAPITest#getProductTest_BDDStyle</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">tools.jackson.databind.exc.InvalidDefinitionException: Cannot construct instance of `com.product.api.ProductResponse` (no Creators, like default constructor, exist): cannot deserialize from Object value (no delegate- or property-based Creator)
- at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); byte offset: #UNKNOWN] (through reference chain: java.lang.Object[][0])
-	at tools.jackson.databind.exc.InvalidDefinitionException.from(InvalidDefinitionException.java:70)
-	at tools.jackson.databind.DeserializationContext.reportBadDefinition(DeserializationContext.java:2160)
-	at tools.jackson.databind.DatabindContext.reportBadDefinition(DatabindContext.java:702)
-	at tools.jackson.databind.DeserializationContext.handleMissingInstantiator(DeserializationContext.java:1690)
-	at tools.jackson.databind.deser.bean.BeanDeserializerBase.deserializeFromObjectUsingNonDefault(BeanDeserializerBase.java:1744)
-	at tools.jackson.databind.deser.bean.BeanDeserializer.deserializeFromObject(BeanDeserializer.java:690)
-	at tools.jackson.databind.deser.bean.BeanDeserializer.deserialize(BeanDeserializer.java:209)
-	at tools.jackson.databind.deser.jdk.ObjectArrayDeserializer._deserializeNoNullChecks(ObjectArrayDeserializer.java:502)
-	at tools.jackson.databind.deser.jdk.ObjectArrayDeserializer._deserialize(ObjectArrayDeserializer.java:260)
-	at tools.jackson.databind.deser.jdk.ObjectArrayDeserializer.deserialize(ObjectArrayDeserializer.java:208)
-	at tools.jackson.databind.deser.DeserializationContextExt.readRootValue(DeserializationContextExt.java:352)
-	at tools.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:2696)
-	at tools.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:1556)
-	at com.product.api.ProductAPITest.getProductTest_BDDStyle(ProductAPITest.java:36)
+<h2>Default test</h2><h3 id="m0">com.product.api.ProductLombokTest#getProductTest_WithPOJO_Lombok</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;200&gt; but was &lt;403&gt;.
+
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.java:623)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.java:978)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.java:225)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.java:230)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:101)
+	at com.product.api.ProductLombokTest.getProductTest_WithPOJO_Lombok(ProductLombokTest.java:20)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
