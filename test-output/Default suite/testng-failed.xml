@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.product.api.ProductLombokTest">
+      <class name="com.pet.api.CreatePetTest">
         <methods>
-          <include name="getProductTest_WithPOJO_Lombok"/>
+          <include name="createPet_WithBuilderPattern_Test"/>
         </methods>
-      </class> <!-- com.product.api.ProductLombokTest -->
+      </class> <!-- com.pet.api.CreatePetTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

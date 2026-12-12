@@ -57,9 +57,9 @@ function toggleAllBoxes() {
 <tr>
 <td>Tests passed/Failed/Skipped:</td><td>0/1/0</td>
 </tr><tr>
-<td>Started on:</td><td>Tue Dec 08 14:52:01 EST 2026</td>
+<td>Started on:</td><td>Sat Dec 12 07:36:32 EST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>0 seconds (742 ms)</td>
+<tr><td>Total time:</td><td>2 seconds (2831 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -76,16 +76,10 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='com.product.api.ProductLombokTest.getProductTest_WithPOJO_Lombok()'><b>getProductTest_WithPOJO_Lombok</b><br>Test class: com.product.api.ProductLombokTest</td>
-<td><div><pre>java.lang.AssertionError: 1 expectation failed.
-Expected status code &lt;200&gt; but was &lt;403&gt;.
-
-	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.java:623)
-	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.java:978)
-	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.java:225)
-	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.java:230)
-	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:101)
-	at com.product.api.ProductLombokTest.getProductTest_WithPOJO_Lombok(ProductLombokTest.java:20)
+<td title='com.pet.api.CreatePetTest.createPet_WithBuilderPattern_Test()'><b>createPet_WithBuilderPattern_Test</b><br>Test class: com.pet.api.CreatePetTest</td>
+<td><div><pre>java.lang.ArrayIndexOutOfBoundsException: Index 1 out of bounds for length 1
+	at java.base/java.util.Arrays$ArrayList.get(Arrays.java:4266)
+	at com.pet.api.CreatePetTest.createPet_WithBuilderPattern_Test(CreatePetTest.java:239)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -112,16 +106,10 @@ Expected status code &lt;200&gt; but was &lt;403&gt;.
 	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</pre></div><a href='#' onClick='toggleBox("stack-trace1341404543", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1341404543'><pre>java.lang.AssertionError: 1 expectation failed.
-Expected status code &lt;200&gt; but was &lt;403&gt;.
-
-	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.java:623)
-	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.java:978)
-	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.java:225)
-	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.java:230)
-	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:101)
-	at com.product.api.ProductLombokTest.getProductTest_WithPOJO_Lombok(ProductLombokTest.java:20)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1033304734", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1033304734'><pre>java.lang.ArrayIndexOutOfBoundsException: Index 1 out of bounds for length 1
+	at java.base/java.util.Arrays$ArrayList.get(Arrays.java:4266)
+	at com.pet.api.CreatePetTest.createPet_WithBuilderPattern_Test(CreatePetTest.java:239)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -149,8 +137,8 @@ Expected status code &lt;200&gt; but was &lt;403&gt;.
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 </pre></div></td>
-<td>0</td>
-<td>com.product.api.ProductLombokTest@62ddbd7e</td></tr>
+<td>2</td>
+<td>com.pet.api.CreatePetTest@1b7cc17c</td></tr>
 </table><p>
 </body>
 </html>

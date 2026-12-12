@@ -50,7 +50,7 @@
               <ul>
                 <li>
                   <a href="#" panel-name="test-xml-Default_suite" class="navigator-link ">
-                    <span>C:\Users\DMVTEK\AppData\Local\Temp\testng-eclipse--1828830831\testng-customsuite.xml</span>
+                    <span>C:\Users\DMVTEK\AppData\Local\Temp\testng-eclipse--1047973736\testng-customsuite.xml</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
@@ -103,7 +103,7 @@
                     <div class="method-list-content failed suite-Default_suite">
                       <span>
                         <img src="failed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Default_suite" title="com.product.api.ProductLombokTest" class="method navigator-link" hash-for-method="getProductTest_WithPOJO_Lombok">getProductTest_WithPOJO_Lombok</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Default_suite" title="com.pet.api.CreatePetTest" class="method navigator-link" hash-for-method="createPet_WithBuilderPattern_Test">createPet_WithBuilderPattern_Test</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content failed suite-Default_suite -->
@@ -121,23 +121,17 @@
           <div class="suite-Default_suite-class-failed">
             <div class="main-panel-header rounded-window-top">
               <img src="failed.png"/>
-              <span class="class-name">com.product.api.ProductLombokTest</span>
+              <span class="class-name">com.pet.api.CreatePetTest</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
-                  <a name="getProductTest_WithPOJO_Lombok">
-                  </a> <!-- getProductTest_WithPOJO_Lombok -->
-                  <span class="method-name">getProductTest_WithPOJO_Lombok</span>
-                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
-Expected status code &lt;200&gt; but was &lt;403&gt;.
-
-	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.java:623)
-	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.java:978)
-	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.java:225)
-	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.java:230)
-	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:101)
-	at com.product.api.ProductLombokTest.getProductTest_WithPOJO_Lombok(ProductLombokTest.java:20)
+                  <a name="createPet_WithBuilderPattern_Test">
+                  </a> <!-- createPet_WithBuilderPattern_Test -->
+                  <span class="method-name">createPet_WithBuilderPattern_Test</span>
+                  <div class="stack-trace">java.lang.ArrayIndexOutOfBoundsException: Index 1 out of bounds for length 1
+	at java.base/java.util.Arrays$ArrayList.get(Arrays.java:4266)
+	at com.pet.api.CreatePetTest.createPet_WithBuilderPattern_Test(CreatePetTest.java:239)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -173,7 +167,7 @@ Expected status code &lt;200&gt; but was &lt;403&gt;.
         </div> <!-- panel Default_suite -->
         <div panel-name="test-xml-Default_suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">C:\Users\DMVTEK\AppData\Local\Temp\testng-eclipse--1828830831\testng-customsuite.xml</span>
+            <span class="header-content">C:\Users\DMVTEK\AppData\Local\Temp\testng-eclipse--1047973736\testng-customsuite.xml</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <pre>
@@ -182,7 +176,11 @@ Expected status code &lt;200&gt; but was &lt;403&gt;.
 &lt;suite name=&quot;Default suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
   &lt;test thread-count=&quot;5&quot; name=&quot;Default test&quot; verbose=&quot;2&quot;&gt;
     &lt;classes&gt;
-      &lt;class name=&quot;com.product.api.ProductLombokTest&quot;/&gt;
+      &lt;class name=&quot;com.pet.api.CreatePetTest&quot;&gt;
+        &lt;methods&gt;
+          &lt;include name=&quot;createPet_WithBuilderPattern_Test&quot;/&gt;
+        &lt;/methods&gt;
+      &lt;/class&gt; &lt;!-- com.pet.api.CreatePetTest --&gt;
     &lt;/classes&gt;
   &lt;/test&gt; &lt;!-- Default test --&gt;
 &lt;/suite&gt; &lt;!-- Default suite --&gt;
@@ -224,14 +222,14 @@ data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
 data.addRows(1);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'getProductTest_WithPOJO_Lombok')
-data.setCell(0, 2, 'com.product.api.ProductLombokTest')
-data.setCell(0, 3, 711);
+data.setCell(0, 1, 'createPet_WithBuilderPattern_Test')
+data.setCell(0, 2, 'com.pet.api.CreatePetTest')
+data.setCell(0, 3, 2777);
 window.suiteTableData['Default_suite']= { tableData: data, tableDiv: 'times-div-Default_suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 711 ms</span>
+              <span class="suite-total-time">Total running time: 2 seconds</span>
               <div id="times-div-Default_suite">
               </div> <!-- times-div-Default_suite -->
             </div> <!-- times-div -->
@@ -246,9 +244,16 @@ return data;
         </div> <!-- panel -->
         <div panel-name="ignored-methods-Default_suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">0 ignored methods</span>
+            <span class="header-content">1 ignored method</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.pet.api.CreatePetTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">createPetTest</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
         <div panel-name="chronological-Default_suite" class="panel">
@@ -257,11 +262,11 @@ return data;
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="chronological-class">
-              <div class="chronological-class-name">com.product.api.ProductLombokTest</div> <!-- chronological-class-name -->
+              <div class="chronological-class-name">com.pet.api.CreatePetTest</div> <!-- chronological-class-name -->
               <div class="test-method">
                 <img src="failed.png">
                 </img>
-                <span class="method-name">getProductTest_WithPOJO_Lombok</span>
+                <span class="method-name">createPet_WithBuilderPattern_Test</span>
                 <span class="method-start">0 ms</span>
               </div> <!-- test-method -->
           </div> <!-- main-panel-content rounded-window-bottom -->
