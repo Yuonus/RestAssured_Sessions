@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.pet.api.CreatePetTest">
+      <class name="schemavalidation.SchemaValidationTest">
         <methods>
-          <include name="createPet_WithBuilderPattern_Test"/>
+          <include name="getUsersSchemaTest_Validation"/>
         </methods>
-      </class> <!-- com.pet.api.CreatePetTest -->
+      </class> <!-- schemavalidation.SchemaValidationTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
